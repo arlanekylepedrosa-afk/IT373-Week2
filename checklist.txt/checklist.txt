@@ -1,0 +1,59 @@
+# IT373 Week 1 Django Basic Setup - Environment Checklist
+
+Project folder created using: mkdir "IT373-Week1"
+Navigated to folder using: cd "IT373-Week1"
+Folder structure initialized and ready
+
+Verified Python installation: python --version → Python 3.12.11 confirmed ✅
+
+Created virtual environment: python -m venv .venv
+Activated virtual environment: source .venv/bin/activate
+
+Installed Django in virtual environment: pip install django
+Verified Django installation: python -m django --version
+
+Created Django project: django-admin startproject config .
+Project created successfully in current directory
+
+Started development server: python manage.py runserver
+Opened browser to: http://127.0.0.1:8000/
+Django welcome page displayed successfully
+Server running without errors on port 8000
+
+Created 'core' app: python manage.py startapp core
+Added 'core' to INSTALLED_APPS in config/settings.py
+
+Created templates directory: mkdir core/templates
+Created base.html template
+Template folder structure ready for template inheritance
+
+Created views in core/views.py:
+  - home(request) view with context data
+  - about(request) view for about page
+  - hello(request) view with course and week variables
+
+Created base.html with:
+  - HTML5 structure
+  - {% block title %} and {% block content %} template blocks
+
+Created home.html extending base.html with welcome content
+Created about.html with student information:
+  - Name: Ramcez James Fat
+  - Student ID: 2023-11485
+All templates properly extending base template
+
+Created core/urls.py with URL patterns:
+  - path('', views.home, name='home')
+  - path('about/', views.about, name='about')
+  - path('hello/', views.hello, name='hello')
+
+Initialized Git repository: git init
+Added all files: git add .
+Created initial commit: git commit -m "Finished Exercise 1"
+Git repository successfully initialized
+
+Created GitHub repository: Django-Playground
+Added remote origin: git remote add origin https://github.com/ramisys/Django-Playground.git
+Pushed to GitHub: git push origin master
+Repository successfully synced with GitHub
+add this to the context.txt
